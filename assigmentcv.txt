@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Olufemi Alexander Olojede</title>
+</head>
+
+<body>
+
+<!-- This is a comment -->
+
+<!-- semantic
+eg. <header>, <footer>, <article>, <section>, <nav>, <form>, <img>, <table>
+h1 to h6, p, a, ul, ol, li, etc.
+-->
+
+<!-- Non semantic
+eg. <div>, <span>
+-->
+
+<header>
+    <h1>Olufemi Alexander Olojede</h1>
+    <p>Sheffield, United Kingdom</p>
+    <p>Phone: +44 7799 445885</p>
+    <p>Email: olufemi.a.olojede@gmail.com</p>
+    <p>LinkedIn: linkedin.com/in/olufemi-alexander-olojede-ab8930266</p>
+    <p>GitHub: https://github.com/olufemiaolojede-cyber</p>
+</header>
+
+<section>
+<h2>Professional Summary</h2>
+<p>
+Data Analyst / Data Scientist with 3+ years of experience working with large product and operational datasets. 
+Skilled in SQL, Python, Power BI, and statistical analysis with experience generating insights from large datasets. 
+Experienced in exploratory data analysis, KPI monitoring, and translating data insights into business improvements.
+</p>
+</section>
+
+<section>
+<h2>Core Skills</h2>
+<ul>
+<li>Advanced SQL (CTEs, window functions, complex joins)</li>
+<li>Python (Pandas, NumPy)</li>
+<li>A/B Testing and Experiment Analysis</li>
+<li>Exploratory Data Analysis (EDA)</li>
+<li>Power BI and Data Visualization</li>
+<li>KPI Development and Monitoring</li>
+<li>Large Dataset Analysis</li>
+<li>Business Intelligence Reporting</li>
+</ul>
+</section>
+
+<section>
+<h2>Professional Experience</h2>
+
+<h3>Data Analyst – Code-Ultima | Jan 2025 – Present</h3>
+<ul>
+<li>Analyze large operational and customer datasets using SQL and Python.</li>
+<li>Perform exploratory data analysis on datasets exceeding 100k+ records.</li>
+<li>Design and maintain Power BI dashboards for KPI monitoring.</li>
+<li>Develop complex SQL queries and data pipelines.</li>
+</ul>
+
+<h3>Junior Business Data Analyst – Digital Echoes | Nov 2021 – Present</h3>
+<ul>
+<li>Collected and analyzed operational data to support business decisions.</li>
+<li>Conducted exploratory data analysis to identify patterns and trends.</li>
+<li>Built automated dashboards to monitor operational metrics.</li>
+<li>Presented insights to stakeholders using reports and visual dashboards.</li>
+</ul>
+
+<h3>Head of Insurance Claims – Ark Insurance Brokers Limited | Oct 2017 – Oct 2021</h3>
+<ul>
+<li>Managed claims reporting and operational performance analysis.</li>
+<li>Analyzed claims datasets improving settlement outcomes by 15%.</li>
+<li>Prepared management reports for executive decision-making.</li>
+</ul>
+
+</section>
+
+<section>
+<h2>Education</h2>
+<p>MSc International Business & Marketing – Sheffield Hallam University, UK</p>
+<p>BSc Insurance – Lagos State University</p>
+</section>
+
+<footer>
+<p>© 2025 Olufemi Alexander Olojede</p>
+</footer>
+
+</body>
+</html>
